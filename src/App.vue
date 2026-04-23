@@ -17,6 +17,7 @@ const handleBackToTemplates = () => {
     }
   }
   templateStore.selectTemplate('')
+  checklistStore.clearChecklist()
 }
 
 onMounted(() => {

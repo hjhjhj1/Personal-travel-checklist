@@ -206,6 +206,8 @@ import TravelItem from './TravelItem.vue'
 import * as XLSX from 'xlsx'
 import type { TravelChecklist, TravelItem as TravelItemType } from '../types'
 
+const emit = defineEmits(['back'])
+
 const checklistStore = useChecklistStore()
 const templateStore = useTemplateStore()
 
